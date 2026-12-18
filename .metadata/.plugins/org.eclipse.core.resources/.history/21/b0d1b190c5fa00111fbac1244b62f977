@@ -1,0 +1,29 @@
+package svpcet;
+
+abstract class Animal {
+	abstract void sound();
+	void eat() {
+		System.out.println("Animal is eating");
+	}
+}
+class dog extends Animal{
+	@Override
+	void sound() {
+		System.out.println("Dog barks");
+	}
+	
+}
+class cat extends Animal{
+	@Override
+	void sound() {
+		System.out.println("Cat meows");
+	}
+}
+public class abstraction{
+	public static void main(String[] args) {
+		dog a=new dog();
+		a.sound();
+		cat c=new cat ();
+		c.sound();
+	}
+}

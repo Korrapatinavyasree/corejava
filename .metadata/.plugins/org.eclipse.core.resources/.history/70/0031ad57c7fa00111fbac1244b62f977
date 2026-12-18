@@ -1,0 +1,9 @@
+package svpcet;
+import java.util.*;
+public class mapinterface {
+	public static void main(String[] args) {
+		Map<Integer,String> s=new HashMap<>();
+		s.put(101,Navyasree)
+	}
+
+}
