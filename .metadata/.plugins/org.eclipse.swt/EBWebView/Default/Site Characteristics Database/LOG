@@ -1,3 +1,5 @@
-2026/12/18-16:04:57.317 b570 Reusing MANIFEST C:\Users\korra\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Site Characteristics Database/MANIFEST-000001
-2026/12/18-16:04:57.317 b570 Recovering log #3
-2026/12/18-16:04:57.318 b570 Reusing old log C:\Users\korra\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Site Characteristics Database/000003.log 
+2026/12/24-20:12:03.738 3954 Recovering log #109
+2026/12/24-20:12:03.738 3954 Level-0 table #111: started
+2026/12/24-20:12:03.749 3954 Level-0 table #111: 162 bytes OK
+2026/12/24-20:12:03.760 3954 Delete type=0 #109
+2026/12/24-20:12:03.760 3954 Delete type=3 #107

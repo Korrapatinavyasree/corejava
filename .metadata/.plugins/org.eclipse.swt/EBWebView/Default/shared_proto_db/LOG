@@ -1,3 +1,5 @@
-2026/12/18-16:04:57.338 84d8 Reusing MANIFEST C:\Users\korra\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/MANIFEST-000001
-2026/12/18-16:04:57.339 84d8 Recovering log #3
-2026/12/18-16:04:57.340 84d8 Reusing old log C:\Users\korra\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db/000003.log 
+2026/12/24-20:12:03.788 342c Recovering log #137
+2026/12/24-20:12:03.789 342c Level-0 table #139: started
+2026/12/24-20:12:03.789 342c Level-0 table #139: 0 bytes OK
+2026/12/24-20:12:03.802 342c Delete type=0 #137
+2026/12/24-20:12:03.802 342c Delete type=3 #135

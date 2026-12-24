@@ -1,9 +1,0 @@
-package svpcet;
-
-public class encapsulation {
-	int age;
-	string name;
-	string rollnumber;
-	void setAge(i)
-
-}

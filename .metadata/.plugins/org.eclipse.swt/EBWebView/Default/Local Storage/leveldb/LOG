@@ -1,3 +1,5 @@
-2026/12/18-16:04:57.331 6fe4 Reusing MANIFEST C:\Users\korra\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
-2026/12/18-16:04:57.333 6fe4 Recovering log #3
-2026/12/18-16:04:57.337 6fe4 Reusing old log C:\Users\korra\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Local Storage\leveldb/000003.log 
+2026/12/24-20:12:03.761 1584 Recovering log #82
+2026/12/24-20:12:03.762 1584 Level-0 table #84: started
+2026/12/24-20:12:03.762 1584 Level-0 table #84: 0 bytes OK
+2026/12/24-20:12:03.786 1584 Delete type=0 #82
+2026/12/24-20:12:03.786 1584 Delete type=3 #80

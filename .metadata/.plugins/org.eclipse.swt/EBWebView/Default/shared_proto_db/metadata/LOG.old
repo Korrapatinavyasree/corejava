@@ -1,3 +1,14 @@
-2026/12/18-15:58:27.119 b6f8 Reusing MANIFEST C:\Users\korra\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/MANIFEST-000001
-2026/12/18-15:58:27.120 b6f8 Recovering log #3
-2026/12/18-15:58:27.120 b6f8 Reusing old log C:\Users\korra\eclipse-workspace\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/000003.log 
+2026/12/24-13:43:27.127 1d80 Recovering log #153
+2026/12/24-13:43:27.127 1d80 Level-0 table #155: started
+2026/12/24-13:43:27.133 1d80 Level-0 table #155: 124 bytes OK
+2026/12/24-13:43:27.146 1d80 Delete type=0 #153
+2026/12/24-13:43:27.146 1d80 Delete type=3 #151
+2026/12/24-13:43:27.151 29c8 Compacting 4@0 + 1@1 files
+2026/12/24-13:43:27.161 29c8 Generated table #157@0: 14 keys, 254 bytes
+2026/12/24-13:43:27.161 29c8 Compacted 4@0 + 1@1 files => 254 bytes
+2026/12/24-13:43:27.162 29c8 compacted to: files[ 0 1 0 0 0 0 0 ]
+2026/12/24-13:43:27.163 29c8 Delete type=2 #144
+2026/12/24-13:43:27.163 29c8 Delete type=2 #146
+2026/12/24-13:43:27.163 29c8 Delete type=2 #149
+2026/12/24-13:43:27.163 29c8 Delete type=2 #152
+2026/12/24-13:43:27.163 29c8 Delete type=2 #155
