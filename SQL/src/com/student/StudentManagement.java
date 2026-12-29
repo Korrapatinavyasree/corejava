@@ -15,14 +15,22 @@ public class StudentManagement {
 		sc.nextLine();
 		System.out.print("Enter Course: ");
 		String course=sc.nextLine();
-		String sql="INSERT INTO students"
+		String sql="INSERT INTO student"
 				+"(name,email,age,course)"
 				+"VALUES(?,?,?,?)";
-		try(Connection con=DBConnection.getConnection());
-				prepareStatement ps=con.prepareStatement(sql)){
-					ps.setString(1,name);
-					ps.setString(2,email);
-				}
+		try(Connection con=DBConnection.getConnection();
+				PreparedStatement ps=con.prepareStatement(sql)){
+			ps.setString(1, name);
+			ps.setString(2, email);
+			ps.setInt(3, age);
+			ps.setString(4, course);
+			int result=ps.executeUpdate();
+			if(result>0) {
+				System.out.println("Student Inserted Successfully!");
+			}
+		}catch(SQLException e) {
+			e.printStackTrace();
+		}sc.close();
 	}
-
 }
+					
